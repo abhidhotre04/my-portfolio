@@ -1,17 +1,17 @@
 export const certificates = [
   {
-    title: "Google Data Analytics",
-    issuer: "Google",
-    image: "/certificates/google-data-analytics.jpg",
+    title: " Deloitte Data Analytics",
+    issuer: "Forage",
+    image: "/certificates/deloitte-data-analytics.jpg",
   },
   {
-    title: "Python Programming",
-    issuer: "Udemy",
-    image: "/certificates/python.jpg",
+    title: "Data Science",
+    issuer: "Oasis Infobyte",
+    image: "/certificates/data-science.jpg",
   },
   {
-    title: "Machine Learning",
-    issuer: "Coursera",
-    image: "/certificates/ml.jpg",
+    title: "Data Labeling",
+    issuer: "Forage",
+    image: "/certificates/data-labeling.jpg",
   },
 ];

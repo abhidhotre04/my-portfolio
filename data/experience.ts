@@ -15,11 +15,11 @@ export const experiences = [
   },
 
   {
-    role: "Data Analytics Projects",
-    company: "Personal Projects",
-    duration: "2025 - Present",
+    role: "Data Analytics Intern",
+    company: "Oasis Infobyte",
+    duration: "Oct 2025 - Nov 2025",
     description:
-      "Developed multiple data analysis projects including Delhi Traffic Analysis using Python, Pandas and Matplotlib.",
+      "Conacted and Manage Leads for the company and Created Data Analysis Reports.",
     technologies: [
       "Python",
       "Pandas",
@@ -28,31 +28,31 @@ export const experiences = [
     ],
   },
 
-  {
-    role: "Android Application Developer",
-    company: "Academic Projects",
-    duration: "2023 - 2025",
-    description:
-      "Built Android applications including Helping Hands using Kotlin, Firebase and MySQL.",
-    technologies: [
-      "Kotlin",
-      "Firebase",
-      "MySQL",
-      "Android Studio"
-    ],
-  },
+  // {
+  //   role: "Android Application Developer",
+  //   company: "Academic Projects",
+  //   duration: "2023 - 2025",
+  //   description:
+  //     "Built Android applications including Helping Hands using Kotlin, Firebase and MySQL.",
+  //   technologies: [
+  //     "Kotlin",
+  //     "Firebase",
+  //     "MySQL",
+  //     "Android Studio"
+  //   ],
+  // },
 
-  {
-    role: "Backend Developer",
-    company: "Academic Projects",
-    duration: "2025",
-    description:
-      "Developed AI Question Generator using Flask, Python and MySQL with REST APIs.",
-    technologies: [
-      "Python",
-      "Flask",
-      "MySQL",
-      "REST API"
-    ],
-  },
+  // {
+  //   role: "Backend Developer",
+  //   company: "Academic Projects",
+  //   duration: "2025",
+  //   description:
+  //     "Developed AI Question Generator using Flask, Python and MySQL with REST APIs.",
+  //   technologies: [
+  //     "Python",
+  //     "Flask",
+  //     "MySQL",
+  //     "REST API"
+  //   ],
+  // },
 ];
