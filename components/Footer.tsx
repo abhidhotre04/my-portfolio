@@ -23,15 +23,17 @@ export default function Footer() {
           <div className="flex gap-6 text-2xl">
 
             <a
-              href="https://github.com/YOUR_USERNAME"
+              href="https://github.com/abhidhotre04"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <FaGithub className="hover:text-blue-500 transition" />
             </a>
 
             <a
-              href="https://linkedin.com/in/YOUR_USERNAME"
+              href="https://linkedin.com/in/abhishekdhotre02"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <FaLinkedin className="hover:text-blue-500 transition" />
             </a>
